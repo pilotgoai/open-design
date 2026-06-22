@@ -1,0 +1,40 @@
+{
+  "candidateId": "358cc3f8-df55-4d75-9c92-2a0aaa7f6cd7",
+  "projectId": "ds-pilotgo-is-a-practical-design-system",
+  "runId": "aecb404c-f586-4139-a70e-dd97af34ab67",
+  "conversationId": "b9a0b911-542c-49c4-89ff-25610fea75e6",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1782147753206
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 7579,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 5013,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 2472,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 11119,
+      "copied": true
+    }
+  ]
+}
